@@ -1,6 +1,8 @@
 Overview
-Project: Showverse - Movie Ticket Booking System 
+Project: Showverse - Movie Ticket Booking System
+
 Stakeholders: Product Owner; Dev Lead; QA; DevOps; Security; Finance 
+
 Goal: Build an industry‑standard ticketing backend supporting concurrent bookings, email notifications, secure auth, and event‑driven processing. 
 
 Business Objectives
