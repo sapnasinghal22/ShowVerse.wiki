@@ -6,6 +6,10 @@ The BRD focuses on **WHY** the product is needed. It is a strategic document cre
 **Target Audience**: Executives, business stakeholders, project managers, stakeholders.   
 **Key Contents**: Executive summary, business goals & KPIs, project scope (in-scope/out-of-scope), risks, and ROI analysis.   
 
+
+***
+
+
 # Overview  
 Project: Showverse - Movie Ticket Booking System  
 Stakeholders: Product Owner; Dev Lead; QA; DevOps; Security; Finance  
