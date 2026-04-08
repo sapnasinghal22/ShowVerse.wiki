@@ -1,4 +1,4 @@
- High-Level Design – Online Ticket Booking System
+#High-Level Design – Online Ticket Booking System
 
 This system is designed to handle high user traffic for browsing movies, selecting seats, and booking tickets efficiently while preventing issues like double booking.# 
 
