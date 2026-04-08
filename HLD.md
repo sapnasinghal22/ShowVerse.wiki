@@ -1,4 +1,4 @@
-# ## High-Level Design – Online Ticket Booking System
+ High-Level Design – Online Ticket Booking System
 
 This system is designed to handle high user traffic for browsing movies, selecting seats, and booking tickets efficiently while preventing issues like double booking.# 
 
@@ -8,7 +8,7 @@ The architecture follows a scalable and distributed approach using load balancin
 <img width="901" height="359" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/abba8e86-4e40-4521-9731-52604529fdc1" />
 
 
-## ### Components Overview:
+ Components Overview:
 
 *** **Client****: Users access the system via web or mobile applications.
 *** **CDN****: Serves static content like images, posters, and UI assets to reduce latency.
